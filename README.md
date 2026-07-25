@@ -1,2 +1,2 @@
-[![CPJiNan's GitHub stats](https://github-readme-stats.vercel.app/api?username=CPJiNan)](https://github.com/anuraghazra/github-readme-stats)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=CPJiNan)](https://github.com/anuraghazra/github-readme-stats)
+[![CPJiNan's GitHub stats](https://github-stats-extended.vercel.app/api?username=CPJiNan)](https://github.com/stats-organization/github-stats-extended)
+[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=CPJiNan)](https://github.com/stats-organization/github-stats-extended)
